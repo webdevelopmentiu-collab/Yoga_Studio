@@ -1,0 +1,359 @@
+.about {
+  min-height: 100vh;
+}
+
+.about-hero {
+  background: linear-gradient(135deg, #9db89d 0%, #7ba67b 100%);
+  color: white;
+  padding: 150px 2rem 4rem;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.about-hero-content h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: bold;
+  margin-bottom: 1rem;
+  letter-spacing: -1px;
+}
+
+.about-hero-content p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+}
+
+/* Story Section */
+.story-section {
+  padding: 6rem 2rem;
+  background: white;
+}
+
+.dark-mode .story-section {
+  background: #1a1a1a;
+}
+
+.section-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.story-content h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #2c2c2c;
+}
+
+.dark-mode .story-content h2 {
+  color: #f5f1e8;
+}
+
+.story-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #8b7355;
+  margin-bottom: 1.5rem;
+}
+
+.dark-mode .story-content p {
+  color: #d4c4a8;
+}
+
+.image-placeholder {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #e8dcc8 0%, #d4c4a8 50%, #9db89d 100%);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+/* Mission Section */
+.mission-section {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, rgba(157, 184, 157, 0.05) 0%, rgba(232, 220, 200, 0.05) 100%);
+}
+
+.mission-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  color: #2c2c2c;
+}
+
+.dark-mode .mission-section h2 {
+  color: #f5f1e8;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.mission-card {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(157, 184, 157, 0.1);
+}
+
+.dark-mode .mission-card {
+  background: #2c2c2c;
+  border-color: rgba(157, 184, 157, 0.2);
+}
+
+.mission-card:hover {
+  transform: translateY(-5px);
+  border-color: #9db89d;
+}
+
+.mission-icon {
+  color: #9db89d;
+  margin-bottom: 1.5rem;
+}
+
+.mission-card h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #8b7355;
+}
+
+.dark-mode .mission-card h3 {
+  color: #c1d9b8;
+}
+
+.mission-card p {
+  color: #8b7355;
+  line-height: 1.7;
+}
+
+.dark-mode .mission-card p {
+  color: #d4c4a8;
+}
+
+/* Timeline */
+.timeline-section {
+  padding: 6rem 2rem;
+  background: white;
+}
+
+.dark-mode .timeline-section {
+  background: #1a1a1a;
+}
+
+.timeline-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  color: #2c2c2c;
+}
+
+.dark-mode .timeline-section h2 {
+  color: #f5f1e8;
+}
+
+.timeline {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(to bottom, #9db89d, #d4c4a8);
+}
+
+.timeline-item {
+  display: flex;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+  text-align: right;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+  text-align: left;
+}
+
+.timeline-content {
+  width: 45%;
+  padding: 0 2rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  background: #9db89d;
+  border: 4px solid white;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.dark-mode .timeline-dot {
+  border-color: #1a1a1a;
+}
+
+.timeline-content h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #9db89d;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content p {
+  color: #8b7355;
+  font-size: 1.1rem;
+}
+
+.dark-mode .timeline-content p {
+  color: #d4c4a8;
+}
+
+/* Instructors */
+.instructors-section {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, rgba(157, 184, 157, 0.05) 0%, rgba(232, 220, 200, 0.05) 100%);
+}
+
+.instructors-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  color: #2c2c2c;
+}
+
+.dark-mode .instructors-section h2 {
+  color: #f5f1e8;
+}
+
+.instructors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.instructor-card {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(157, 184, 157, 0.1);
+}
+
+.dark-mode .instructor-card {
+  background: #2c2c2c;
+  border-color: rgba(157, 184, 157, 0.2);
+}
+
+.instructor-card:hover {
+  transform: translateY(-10px);
+  border-color: #9db89d;
+}
+
+.instructor-avatar {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+}
+
+.instructor-card h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #8b7355;
+}
+
+.dark-mode .instructor-card h3 {
+  color: #c1d9b8;
+}
+
+.instructor-role {
+  color: #9db89d;
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+.instructor-specialty {
+  color: #8b7355;
+  font-size: 0.9rem;
+}
+
+.dark-mode .instructor-specialty {
+  color: #d4c4a8;
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    margin-top: 60px;
+  }
+
+  .section-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .story-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .timeline::before {
+    left: 0;
+  }
+
+  .timeline-item {
+    flex-direction: column !important;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-content {
+    text-align: left !important;
+  }
+
+  .timeline-content {
+    width: 100%;
+    padding: 0 0 0 3rem;
+  }
+
+  .timeline-dot {
+    left: 0;
+  }
+
+  .instructors-grid {
+    grid-template-columns: 1fr;
+  }
+}
